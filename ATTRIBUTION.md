@@ -63,6 +63,14 @@ Rows added from open WordCraft pull requests (the PR branch commit the rows were
 
 - storytold/Wordcraft#331 (`38253611d`, View > Window: Switch Windows, Arrange All, Side by Side, Synchronous Scrolling): written by vangel76 with Claude, AI-generated, not reviewed by a native speaker.
 
+## Russian translations (craft-i18n#382)
+
+Viacheslav Revin (@supersfera-online) contributed Russian (`ru`) catalogs and additions in
+`locales/ru/anicraft.tsv`, `locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`,
+`locales/ru/pdfcraft.tsv`, `locales/ru/photocraft.tsv`, `locales/ru/texturecraft.tsv`, and
+`locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
+meaning of the English source strings and reviewed by a native Russian speaker (@supersfera-online).
+
 ## WordCraft egui 0.37 migration additions
 
 @skylartaylor contributed the `Delete Around Caret in Equation` row in `bg`, `cs`, `da`,
@@ -378,11 +386,3 @@ TextureCraft's `ui-egui/src/i18n` tables.
 Also adds five info-icon tooltip and note strings of the same window (the mesh path, Select..., Normal map
 format and UV tile hints, and the note that choosing or reimporting a mesh recomputes all channels) to the same nine
 catalogs, with the same AI-assisted origin and no native-speaker review.
-
-## Russian translations (craft-i18n#382)
-
-Viacheslav Revin (@supersfera-online) contributed Russian (`ru`) catalogs and additions in
-`locales/ru/anicraft.tsv`, `locales/ru/cadcraft.tsv`, `locales/ru/common.tsv`,
-`locales/ru/pdfcraft.tsv`, `locales/ru/photocraft.tsv`, `locales/ru/texturecraft.tsv`, and
-`locales/ru/wordcraft.tsv`. The translations were drafted with AI assistance from the plain
-meaning of the English source strings and reviewed by a native Russian speaker (@supersfera-online).
